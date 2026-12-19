@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Anlan: NPD coping & recovery companion",
+    "description": "Adds an npd-guardian skill for people hurt by manipulation, devaluation or emotional abuse. It detects 15 manipulation patterns (gaslighting, love bombing, hoovering, intermittent reinforcement and more), decodes pasted chat logs, SMS, email or transcripts line by line, and applies a green/yellow/orange/red risk triage; each case receives a six-part coping plan, copy-ready reply scripts in three intensity levels and a three-stage recovery roadmap, with weekly self-assessment logging. Self-harm, domestic violence, stalking or threat signals immediately switch to a crisis flow with 12356 / 110 / protection-order referral and evidence-preservation guidance. Invoked when you paste a WeChat log and ask what it means, ask how to reply or set boundaries, or ask for a recovery plan after leaving; it spends extra model requests and can run local Python 3.9+ standard-library detectors. No API key is needed and no chat log is uploaded. It never gives a clinical diagnosis to a third party, never recommends illegal retaliation or digital vigilantism, and never tells you to 「meet halfway」 with abuse.",
+    "detail": "docs/DETAIL.md"
+  }
+}

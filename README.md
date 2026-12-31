@@ -1,5 +1,8 @@
 # dsh-npd-guardian
 
+**GitHub / GitHub**: [Star this repository / 点 Star](https://github.com/xiaciyiding24/dsh-npd-guardian/stargazers) · [Download release package / 下载插件包](https://github.com/xiaciyiding24/dsh-npd-guardian/releases/download/v0.1.0/dsh-npd-guardian-0.1.0.tgz) · [Release notes / 版本说明](https://github.com/xiaciyiding24/dsh-npd-guardian/releases/tag/v0.1.0)
+
+
 Detects 15 manipulation patterns in chat logs, triages risk in four tiers, and delivers six-part coping plans, ready-to-send scripts and a three-stage recovery roadmap.
 
 识别对话记录中 15 种操纵模式、四级风险分级，输出六段应对方案、可发送话术与三阶段恢复路线图。
